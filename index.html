@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio - จิรายุ โกคูณ</title>
+  <link rel="icon" type="image/png" href="android-chrome-512x512.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">My Portfolio 🌞</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#others">Others</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <section id="about" class="container text-center" style="margin-top:100px;">
+    <img src="IMG_9850.JPG" alt="Profile" class="profile">
+    <h1 class="fw-bold">จิรายุ โกคูณ</h1>
+    <p><em>สาขาเทคโนโลยีดิจิทัลและสารสนเทศ</em></p>
+    <p>คณะวิศวกรรมศาสตร์และเทคโนโลยี  
+      <a href="http://pim.ac.th" target="_blank">สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</a></p>
+    <hr>
+    <p class="lead">
+      สวัสดีครับ ผมเป็นนักศึกษาที่ชอบเรียนรู้ด้านเทคโนโลยีและการพัฒนาเว็บ สนใจงานสาย Front-End และ UX/UI Design
+      ยินดีเรียนรู้สิ่งใหม่ ๆ เสมอครับ 🌻
+    </p>
+  </section>
+
+
+  <section id="education" class="container">
+    <h2>🎓 การศึกษา (Education)</h2>
+    <hr>
+    <ul>
+      <li><strong>สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</strong> — ปริญญาตรี สาขาเทคโนโลยีดิจิทัลและสารสนเทศ</li>
+      <li><strong>วิทยาลัยเทคนิคสระบุรี (SBT)</strong> — ปวส แผนกวิชาไฟฟ้า ควบคุม</li>
+    </ul>
+  </section>
+
+
+  <section id="skills" class="container">
+    <h2>⚙️ ทักษะ (Skills)</h2>
+    <hr>
+    <ul>
+      <li>HTML / CSS / JavaScript / Bootstrap</li>
+      <li>React / Node.js</li>
+      <li>Figma / UX/UI Design</li>
+      <li>Git & GitHub</li>
+    </ul>
+  </section>
+
+
+  <section id="others" class="container">
+    <h2>🌟 อื่น ๆ (Others)</h2>
+    <hr>
+    <ul>
+      <li>ทำงานเป็นช่างบำรุงไฟฟ้าอยู่ที่ NXP 1ปี</li>
+      <li>เข้าร่วม Workshop ด้านการออกแบบ UX/UI</li>
+      <li>ชอบเล่นเกม ดนตรี และออกกำลังกาย</li>
+    </ul>
+  </section>
+
+
+  <section id="contact" class="container">
+    <h2>📞 ช่องทางติดต่อ (Contact)</h2>
+    <hr>
+    <ol>
+      <li>อีเมล: jirayu<span>📧</span>pim.ac.th</li>
+      <li>เบอร์โทร: 0877777777</li>
+      <li>ที่อยู่: บนโลกสักที่ไหนแห่งหนึ่ง</li>
+      <li>Facebook: <a href="#">facebook.com/jirayuหล่อเท่หล่อเท่</a></li>
+    </ol>
+  </section>
+
+
+  <script>
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  sections.forEach(section => observer.observe(section));
+</script>
+
+
+  <footer>
+    <p>&copy; 2025 Jirayu Kokhun 💛</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
